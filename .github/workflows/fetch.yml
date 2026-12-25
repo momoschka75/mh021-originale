@@ -13,22 +13,22 @@ jobs:
         run: |
           set -euo pipefail
           cat > /tmp/dateien.txt <<'EOF'
-c86c137ead1dfb0c3dbee02d7a2024151790db19a8c3000da2157d6159fdc0aa nkn7cjrn.jsonl solana-sample.jsonl
-b6ff7288a1449df154d6f1b12207211e393db5d887411df4d77a601ae952a90b 6xvwqv9m.json sol-usd-kurse.json
-9ebe9a59137d0c8f30aec36e5a0b9fc78d130cf52095c38c4f0ab1df71a6c714 00gu9qx9.json mh02-ergebnis.json
-4c7fac0226f5159b417404965bedc38ab8ecb60eafa74a574acfb36c97447079 g5uyz8ji.sha256 manifest-mh02.sha256
-f1059772ea682b8e5287bbef02aaca14dfadc7f81eb87af6c7b1f1fed6165631 f8io72bz.txt mh021_auswertung.py
-1f785f9432690a3517a0f7950f17f2cebce027f18ed42999f4bc90b35d38577c 53qijbv3.txt lauf.py
-c657e0d8b4feb086f048349cd506c122c40798e3f98265cef8ef2418d272948a f4w3p9lw.txt bericht.py
-3debd7326285abb7c79637e1a817951de46c2b3a72d766d6d1acfacaa66ae048 5nib65k8.txt test_mh021.py
-7d570cf8d9531bb3e09c7a6fb4ed7107251dfecacd79e912c121463133407c3b ilk1pg1d.txt SHA256SUMS.txt
-1e5cf0c1fbbffc0e757d09fdb8c4035a7a3933c68beab20bc63632fe937b2743 klzcuska.txt testergebnis.txt
-90ae09315a858b5a5f77abc5f5d4508c5ae810e1616c5f794e2dc331d05880b6 3gmfhxpu.pdf REPORT.pdf
-34104497d379ba9df2f06511b3ecc57b976e5c914ae4a50c586b7aba1ea435c3 cz2azvb1.md REPORT.md
-ee3d3b2aabe3ef9dbd4156b94ad124e0a8dfc0950576bdc4aec4a919c46e20b6 jzroxiwy.json ergebnis.json
-0fa846919aaa0ad835a2837898ea2ee23e4dfff03c64d96d38432f6ce5ec6fa2 awp2lukq.csv vergleich.csv
-d190627d9a9035054c15e1891b218342dbba8c8544eec1df001e5eef5a42e2b3 ift4diz2.txt lauf.txt
-EOF
+          c86c137ead1dfb0c3dbee02d7a2024151790db19a8c3000da2157d6159fdc0aa nkn7cjrn.jsonl solana-sample.jsonl
+          b6ff7288a1449df154d6f1b12207211e393db5d887411df4d77a601ae952a90b 6xvwqv9m.json sol-usd-kurse.json
+          9ebe9a59137d0c8f30aec36e5a0b9fc78d130cf52095c38c4f0ab1df71a6c714 00gu9qx9.json mh02-ergebnis.json
+          4c7fac0226f5159b417404965bedc38ab8ecb60eafa74a574acfb36c97447079 g5uyz8ji.sha256 manifest-mh02.sha256
+          f1059772ea682b8e5287bbef02aaca14dfadc7f81eb87af6c7b1f1fed6165631 f8io72bz.txt mh021_auswertung.py
+          1f785f9432690a3517a0f7950f17f2cebce027f18ed42999f4bc90b35d38577c 53qijbv3.txt lauf.py
+          c657e0d8b4feb086f048349cd506c122c40798e3f98265cef8ef2418d272948a f4w3p9lw.txt bericht.py
+          3debd7326285abb7c79637e1a817951de46c2b3a72d766d6d1acfacaa66ae048 5nib65k8.txt test_mh021.py
+          7d570cf8d9531bb3e09c7a6fb4ed7107251dfecacd79e912c121463133407c3b ilk1pg1d.txt SHA256SUMS.txt
+          1e5cf0c1fbbffc0e757d09fdb8c4035a7a3933c68beab20bc63632fe937b2743 klzcuska.txt testergebnis.txt
+          90ae09315a858b5a5f77abc5f5d4508c5ae810e1616c5f794e2dc331d05880b6 3gmfhxpu.pdf REPORT.pdf
+          34104497d379ba9df2f06511b3ecc57b976e5c914ae4a50c586b7aba1ea435c3 cz2azvb1.md REPORT.md
+          ee3d3b2aabe3ef9dbd4156b94ad124e0a8dfc0950576bdc4aec4a919c46e20b6 jzroxiwy.json ergebnis.json
+          0fa846919aaa0ad835a2837898ea2ee23e4dfff03c64d96d38432f6ce5ec6fa2 awp2lukq.csv vergleich.csv
+          d190627d9a9035054c15e1891b218342dbba8c8544eec1df001e5eef5a42e2b3 ift4diz2.txt lauf.txt
+          EOF
           while read -r hash slug name; do
             curl -fsSL --retry 5 --retry-delay 2 -o "$name" "https://pomf2.lain.la/f/$slug"
             echo "$hash  $name" | sha256sum -c -
