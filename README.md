@@ -1,15 +1,36 @@
-# MH-02.1 - Originaldateien
+# MH-02.1 und MH-02 - Originaldateien
 
-15 Originaldateien aus MH-02 und MH-02.1, unveraendert, fuer den unabhaengigen Gesamtlauf.
+Oeffentliches Repository mit den unveraenderten Originaldateien in der urspruenglichen Ordnerstruktur. Kein ZIP.
 
-Direkt in ChatGPT:
+## Holen
+
 ```
 git clone https://github.com/momoschka75/mh021-originale.git
+cd mh021-originale
 ```
 
-Einzelne Rohdateien:
+Aufbau:
+
+- `files/mh02/`: alle Dateien aus MH-02, einschliesslich aller 13 Eintraege von `manifest-mh02.sha256`
+- `files/mh-02-1/`: MH-02.1 in der Struktur von `SHA256SUMS.txt` (`scripts/`, `tests/`, `raw/`, Berichte, Ergebnis, CSV)
+
+## Pruefsummen
+
 ```
-https://raw.githubusercontent.com/momoschka75/mh021-originale/main/<Dateiname>
+(cd files/mh02 && sha256sum -c manifest-mh02.sha256)
+(cd files/mh-02-1 && sha256sum -c SHA256SUMS.txt)
 ```
 
-Die Dateien wurden ueber die vorhandenen pomf2-Spiegel geladen und vor dem Commit per SHA-256 geprueft. Die Pruefsummen stehen in `SHA256SUMS.txt` und `manifest-mh02.sha256`.
+## Tests
+
+```
+PYTHONDONTWRITEBYTECODE=1 python3 files/mh-02-1/tests/test_mh021.py -v
+```
+
+## Lauf reproduzieren
+
+```
+PYTHONDONTWRITEBYTECODE=1 python3 files/mh-02-1/scripts/lauf.py
+```
+
+Der Lauf schreibt in `files/mh-02-1/ergebnis.json`, `files/mh-02-1/vergleich.csv` und `files/mh-02-1/raw/lauf.txt`. Vorher eine Kopie anlegen, damit die mitgelieferten Soll-Dateien verglichen werden koennen.
