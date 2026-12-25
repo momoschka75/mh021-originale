@@ -1,0 +1,609 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R 14 0 R 16 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier-Bold /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Length 8200 >>
+stream
+BT /F2 15.00 Tf 1 0 0 1 40.00 795.89 Tm (MH-02.1 - Kompaktpruefung der zeitlichen Preisberechnung) Tj ET
+BT /F2 15.00 Tf 1 0 0 1 40.00 776.89 Tm (\(SOL/USD\)) Tj ET
+0.55 w 40.00 753.89 m 555.28 753.89 l S
+BT /F1 9.40 Tf 1 0 0 1 40.00 741.89 Tm (Stand: 2026-12-25T15:21:23Z. Auftrag: Pruefen und korrigieren, ob die SOL/USD-Umrechnung aus MH-02) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 729.69 Tm (fuer einen Trade den Schlusskurs derselben Minute \(Zukunftsinformation\) verwendet. Alle neuen Dateien) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 717.49 Tm (stehen in files/mh-02-1/. MH-01-, MH-02- und MH-FREE-Dateien wurden nicht geaendert; keine Server-) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 705.29 Tm (oder Produktivaenderungen; keine Kaeufe oder kostenpflichtigen Daten.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 683.59 Tm (1. Kurzergebnis) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 664.09 Tm (Der Fehler ist bestaetigt und korrigiert. Auf dem vorhandenen kostenlosen Datensatz aendern sich) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 651.89 Tm (keine Status, keine Multiples und keine Gewinnerzahlen; 212 von 424 Mints haben korrigierte) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 639.69 Tm (USD-Betraege \(+0,1757 %\).) Tj ET
+0.90 g 40.00 609.59 515.28 14.40 re f 0 g
+BT /F3 7.70 Tf 1 0 0 1 41.60 614.89 Tm (Frage) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 614.89 Tm (Antwort) Tj ET
+0.55 w 40.00 609.59 268.53 14.40 re S
+0.55 w 308.53 609.59 246.75 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 600.49 Tm (Fehler in MH-02?) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 600.49 Tm (Ja. Kurs = Schliesskurs der Minute, in der der Trade) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 590.89 Tm ( liegt. Dieser Schlusskurs steht erst am Minutenende) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 581.29 Tm ( fest.) Tj ET
+0.55 w 40.00 575.99 268.53 33.60 re S
+0.55 w 308.53 575.99 246.75 33.60 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 566.89 Tm (Betroffene Trades im Datensatz) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 566.89 Tm (2724 von 3000 Trades mit Quote SOL nutzten den Schlu) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 557.29 Tm (sskurs ihrer eigenen Minute; alle Trades liegen in M) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 547.69 Tm (inute 14:00 UTC und enden um 14:00:17 UTC.) Tj ET
+0.55 w 40.00 542.39 268.53 33.60 re S
+0.55 w 308.53 542.39 246.75 33.60 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 533.29 Tm (Korrektur) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 533.29 Tm (Kurs der letzten vollstaendig abgeschlossenen Minute) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 523.69 Tm (, die strikt vor dem Trade abgeschlossen ist. Fuer 1) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 514.09 Tm (4:00:00.019-14:00:17.863 ist das 13:59 \(57,02 USD st) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 504.49 Tm (att 56,92 USD\). Exakt auf einer Minutengrenze gilt d) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 494.89 Tm (ie noch davor liegende Kerze.) Tj ET
+0.55 w 40.00 489.59 268.53 52.80 re S
+0.55 w 308.53 489.59 246.75 52.80 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 480.49 Tm (Grenzfall Minutenwechsel) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 480.49 Tm (Streng konservativ: 14:01:00.000 nutzt 13:59; erst 1) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 470.89 Tm (4:01:00.001 nutzt 14:00. Ebenso nutzt 14:00:00.000 d) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 461.29 Tm (ie Kerze 13:58.) Tj ET
+0.55 w 40.00 455.99 268.53 33.60 re S
+0.55 w 308.53 455.99 246.75 33.60 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 446.89 Tm (Wirkung auf Status) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 446.89 Tm (0 Aenderungen: bestaetigte Gewinner 0 -> 0; NO_HIT 7) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 437.29 Tm ( -> 7; NOT_VERIFIED 417 -> 417; Kandidaten 0 -> 0.) Tj ET
+0.55 w 40.00 431.99 268.53 24.00 re S
+0.55 w 308.53 431.99 246.75 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 422.89 Tm (Wirkung auf Multiples) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 422.89 Tm (0 Aenderungen \(alle Trades liegen in derselben Minut) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 413.29 Tm (e, der Kursfaktor kuerzt sich\).) Tj ET
+0.55 w 40.00 407.99 268.53 24.00 re S
+0.55 w 308.53 407.99 246.75 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 398.89 Tm (Geaenderte USD-Werte) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 398.89 Tm (212 Mints \(erster Buy in SOL\): Einstiegs- und Hoechs) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 389.29 Tm (tpreis in USD +0,1757 %. 212 Mints unveraendert \(23 ) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 379.69 Tm (USD-Quote, 189 ohne bepreisten ersten Buy\).) Tj ET
+0.55 w 40.00 374.39 268.53 33.60 re S
+0.55 w 308.53 374.39 246.75 33.60 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 365.29 Tm (Neue NOT_VERIFIED durch die Korrektur) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 365.29 Tm (0. Fehlende vorherige Kerze, unklare Zeitstempel ode) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 355.69 Tm (r nicht eindeutige Trades kamen im Datensatz nicht v) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 346.09 Tm (or; die Regeln dafuer sind getestet.) Tj ET
+0.55 w 40.00 340.79 268.53 33.60 re S
+0.55 w 308.53 340.79 246.75 33.60 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 331.69 Tm (Tests) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 331.69 Tm (13 von 13 bestanden \(tests/testergebnis.txt: Ran 13 ) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 322.09 Tm (tests ... OK\).) Tj ET
+0.55 w 40.00 316.79 268.53 24.00 re S
+0.55 w 308.53 316.79 246.75 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 307.69 Tm (Replikation) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 307.69 Tm (Die alte Fassung reproduziert MH-02 exakt: 424 Mints) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 310.13 298.09 Tm (, 7.632 Felder, 0 Abweichungen.) Tj ET
+0.55 w 40.00 292.79 268.53 24.00 re S
+0.55 w 308.53 292.79 246.75 24.00 re S
+BT /F2 12.50 Tf 1 0 0 1 40.00 280.79 Tm (2. Was untersucht und tatsaechlich ausgefuehrt wurde) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 261.29 Tm (Codepruefung \(statisch gelesen, nichts geaendert\):) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 245.59 Tm (- files/mh02/mh02_sol_usd.py: baut die Kurstabelle; Schluessel ist der Minutenanfang, Wert der) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 233.79 Tm (Coinbase-Schliesskurs [time, low, high, open, close, volume].) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 220.49 Tm (- files/mh02/mh02_auswertung.py: minute_of\(time_ms\) = floor\(time_ms / 1000 / 60\) * 60; in) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 208.69 Tm (evaluate_mint wird fuer jeden Trade rates.get\(minute_of\(t['time']\)\) verwendet, auch fuer den ersten) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 196.89 Tm (Buy und fuer den Hoechstpreis.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 183.59 Tm (- files/mh02/MH-02-PRUEFBERICHT.md: beschreibt die Regel ausdruecklich als 'SOL/USD-Schlusskurs der) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 171.79 Tm (Minute \(UTC\)'. Die Regel war also dokumentiert; der Zeitfehler steckt in der Zuordnung.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 158.49 Tm (- Neue Datei files/mh-02-1/scripts/mh021_auswertung.py: getrennte Funktionen fuer alt \(same_minute\)) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 146.69 Tm (und neu \(previous_closed\); Regeln M2 unveraendert uebernommen; zusaetzliche Pruefung von Zeitstempel) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 134.89 Tm (und Eindeutigkeit.) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 121.59 Tm (Testausfuehrung \(ausgefuehrt am 25.12.2026, Ergebnis in tests/testergebnis.txt\):) Tj ET
+0.90 g 40.00 91.49 515.28 14.40 re f 0 g
+BT /F3 7.70 Tf 1 0 0 1 41.60 96.79 Tm (Nr) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 96.79 Tm (Test) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 96.79 Tm (Ergebnis) Tj ET
+0.55 w 40.00 91.49 35.29 14.40 re S
+0.55 w 75.29 91.49 239.99 14.40 re S
+0.55 w 315.29 91.49 239.99 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 82.39 Tm (01) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 82.39 Tm (Trade am Minutenanfang) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 82.39 Tm (bestanden: 14:00:00.000 nutzt 13:58; 14:00:00.001 ) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 72.79 Tm (nutzt 13:59; nie die laufende Minute) Tj ET
+0.55 w 40.00 67.49 35.29 24.00 re S
+0.55 w 75.29 67.49 239.99 24.00 re S
+0.55 w 315.29 67.49 239.99 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 58.39 Tm (02) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 58.39 Tm (Trade innerhalb der Minute) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 58.39 Tm (bestanden: nutzt vorherige Kerze) Tj ET
+0.55 w 40.00 53.09 35.29 14.40 re S
+0.55 w 75.29 53.09 239.99 14.40 re S
+0.55 w 315.29 53.09 239.99 14.40 re S
+BT /F1 7.5 Tf 1 0 0 1 40.00 24.00 Tm (MH-02.1 - Zeitliche Preisberechnung - Seite 1 von 5) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 10179 >>
+stream
+BT /F3 7.70 Tf 1 0 0 1 41.60 786.79 Tm (03) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 786.79 Tm (Trade am Minutenwechsel) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 786.79 Tm (bestanden: streng: 14:01:00.000 -> 13:59; erst 14:) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 777.19 Tm (01:00.001 -> 14:00) Tj ET
+0.55 w 40.00 771.89 35.29 24.00 re S
+0.55 w 75.29 771.89 239.99 24.00 re S
+0.55 w 315.29 771.89 239.99 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 762.79 Tm (04) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 762.79 Tm (Mehrere Trades in derselben Minute) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 762.79 Tm (bestanden: gleicher vorheriger Kurs fuer alle) Tj ET
+0.55 w 40.00 757.49 35.29 14.40 re S
+0.55 w 75.29 757.49 239.99 14.40 re S
+0.55 w 315.29 757.49 239.99 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 748.39 Tm (05) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 748.39 Tm (Fehlende vorherige Kerze) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 748.39 Tm (bestanden: NOT_VERIFIED, kein Schaetzwert; alte Fa) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 738.79 Tm (ssung meldete faelschlich HIT) Tj ET
+0.55 w 40.00 733.49 35.29 24.00 re S
+0.55 w 75.29 733.49 239.99 24.00 re S
+0.55 w 315.29 733.49 239.99 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 724.39 Tm (06) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 724.39 Tm (Unabhaengigkeit von aktueller/zukuenftiger Kerze) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 724.39 Tm (bestanden: Aenderung der laufenden Kerze aendert d) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 714.79 Tm (as neue Ergebnis nicht) Tj ET
+0.55 w 40.00 709.49 35.29 24.00 re S
+0.55 w 75.29 709.49 239.99 24.00 re S
+0.55 w 315.29 709.49 239.99 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 700.39 Tm (07) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 700.39 Tm (Unklare Zeitstempel) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 700.39 Tm (bestanden: fehlende time oder falsche timestamp-Se) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 690.79 Tm (kunde -> NOT_VERIFIED) Tj ET
+0.55 w 40.00 685.49 35.29 24.00 re S
+0.55 w 75.29 685.49 239.99 24.00 re S
+0.55 w 315.29 685.49 239.99 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 676.39 Tm (08) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 676.39 Tm (Doppelte Zeile) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 676.39 Tm (bestanden: NOT_VERIFIED \(doppelte_zeile\)) Tj ET
+0.55 w 40.00 671.09 35.29 14.40 re S
+0.55 w 75.29 671.09 239.99 14.40 re S
+0.55 w 315.29 671.09 239.99 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 661.99 Tm (09) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 661.99 Tm (Trade ohne Signatur) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 661.99 Tm (bestanden: NOT_VERIFIED \(trade_nicht_eindeutig\)) Tj ET
+0.55 w 40.00 656.69 35.29 14.40 re S
+0.55 w 75.29 656.69 239.99 14.40 re S
+0.55 w 315.29 656.69 239.99 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 647.59 Tm (10) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 647.59 Tm (Schwelle 11x ueber Minutengrenze) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 647.59 Tm (bestanden: 11,04x HIT, 10,80x NO_HIT mit zwei vers) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 637.99 Tm (chiedenen Kursen) Tj ET
+0.55 w 40.00 632.69 35.29 24.00 re S
+0.55 w 75.29 632.69 239.99 24.00 re S
+0.55 w 315.29 632.69 239.99 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 623.59 Tm (11) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 623.59 Tm (Alt/neu koennen Status aendern) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 623.59 Tm (bestanden: synthetisch: alt 8,43x NO_HIT -> neu 11) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 613.99 Tm (,04x HIT) Tj ET
+0.55 w 40.00 608.69 35.29 24.00 re S
+0.55 w 75.29 608.69 239.99 24.00 re S
+0.55 w 315.29 608.69 239.99 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 599.59 Tm (12) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 599.59 Tm (Alte Fassung reproduziert MH-02) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 599.59 Tm (bestanden: 424 Mints, 7.632 Felder, 0 Abweichungen) Tj ET
+0.55 w 40.00 594.29 35.29 14.40 re S
+0.55 w 75.29 594.29 239.99 14.40 re S
+0.55 w 315.29 594.29 239.99 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 585.19 Tm (13) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 76.89 585.19 Tm (Echtdaten-Korrektur) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 585.19 Tm (bestanden: Status gleich, 212 SOL-Einstiege mit Ku) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 316.89 575.59 Tm (rs 13:59, keine neuen Gruende) Tj ET
+0.55 w 40.00 570.29 35.29 24.00 re S
+0.55 w 75.29 570.29 239.99 24.00 re S
+0.55 w 315.29 570.29 239.99 24.00 re S
+BT /F1 9.40 Tf 1 0 0 1 40.00 564.29 Tm (Laufzeitwirkung \(ausgefuehrt auf dem vorhandenen Datensatz, Protokoll in raw/lauf.txt\):) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 548.59 Tm (- Eingabe: files/mh02/solana-sample.jsonl \(3011 Events, 3000 Trades, 424 Mints\) und) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 536.79 Tm (files/mh02/sol-usd-kurse.json \(11 Kerzen, Coinbase SOL-USD 1m, Gegenprobe OKX mit max. 0.088 %) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 524.99 Tm (Unterschied\).) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 511.69 Tm (- Handelszeitraum: 2026-12-11T14:00:00Z bis 2026-12-11T14:00:17Z; alle 3000 Trades in Minute 14:00) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 499.89 Tm (UTC.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 486.59 Tm (- Alte Fassung: Kurs 56.92 \(Schlusskurs 14:00\). Neue Fassung: Kurs 57.02 \(Schlusskurs 13:59,) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 474.79 Tm (abgeschlossen um 14:00:00\). Unterschied 0.1757 %.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 461.49 Tm (- Die Laufzeitwirkung ist ein Ergebnis dieses Skriptlaufs. Eine unabhaengige Laufzeitreproduktion) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 449.69 Tm (durch ChatGPT liegt nicht vor.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 430.39 Tm (3. Welche Berechnungsfehler wurden gefunden) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 410.89 Tm (1. Zukunftsinformation bei der USD-Umrechnung \(Hauptfehler\): Ein Trade bei 14:00:08 bekam den) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 398.69 Tm (Schlusskurs der Minute 14:00 \(56,92 USD\). Dieser Wert entsteht erst um 14:01:00 aus allen Trades der) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 386.49 Tm (Minute; um 14:00:08 war er nicht bekannt. Im Datensatz betrifft das alle 2.724 SOL-Trades; die Trades) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 374.29 Tm (enden 14:00:17,863, also rund 42 Sekunden bevor dieser Kurs feststand.) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 358.59 Tm (2. Mehrminuten-Daten koennen dadurch falsche Multiples und Status bekommen: Der alte Code nimmt fuer) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 346.39 Tm (den Einstieg und fuer jeden spaeteren Punkt jeweils den Schlusskurs von dessen eigener Minute. Liegen) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 334.19 Tm (Einstieg und Hoechstpreis in verschiedenen Minuten, gehen zwei verschiedene Zukunftskurse in das) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 321.99 Tm (Multiple ein. Synthetischer Test 11 zeigt den Extremfall: alt 8,43x \(NO_HIT\), korrekt 11,04x \(HIT\).) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 309.79 Tm (Auf dem 18-Sekunden-Beispiel tritt das nicht auf, weil alles in einer Minute liegt.) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 294.09 Tm (3. Fehlende Behandlung unsicherer Faelle: Die alte Fassung hatte keine Pruefung auf fehlende) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 281.89 Tm (vorherige Kerze \(sie nahm die laufende, falls vorhanden\), keine Pruefung auf unklare Zeitstempel und) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 269.69 Tm (keine Pruefung auf nicht eindeutige Trades \(fehlende Signatur\). Fehlender Kurs hiess) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 257.49 Tm (sol_usd_kurs_fehlt und wurde uebersprungen; eine klare Regel 'vorherige Kerze fehlt' gab es nicht.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 235.79 Tm (4. Welche Korrektur umgesetzt wurde) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 216.29 Tm (- Neue Kursregel \(streng konservativ, Fassung 2\): Eine Kerze mit Beginn m endet bei m + 60. Zulaessig) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 204.49 Tm (ist nur m + 60 < t \(Schluss strikt vor dem Trade\). Daraus folgt minute = floor\(\(time_ms - 1\) / 60000\)) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 192.69 Tm (* 60 - 60. Damit wird eine Kerze, die genau im Moment des Trades endet, noch nicht verwendet.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 179.39 Tm (- Grenzen:) Tj ET
+0.90 g 40.00 151.69 515.28 14.40 re f 0 g
+BT /F3 7.70 Tf 1 0 0 1 41.60 156.99 Tm (Trade-Zeit \(UTC\)) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 200.15 156.99 Tm (verwendete Kerze) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 507.33 156.99 Tm (Kurs) Tj ET
+0.55 w 40.00 151.69 158.55 14.40 re S
+0.55 w 198.55 151.69 307.19 14.40 re S
+0.55 w 505.73 151.69 49.55 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 142.59 Tm (14:00:00.000) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 200.15 142.59 Tm (13:58 \(13:59 endet genau jetzt\)) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 507.33 142.59 Tm (57,04) Tj ET
+0.55 w 40.00 137.29 158.55 14.40 re S
+0.55 w 198.55 137.29 307.19 14.40 re S
+0.55 w 505.73 137.29 49.55 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 128.19 Tm (14:00:00.001) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 200.15 128.19 Tm (13:59) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 507.33 128.19 Tm (57,02) Tj ET
+0.55 w 40.00 122.89 158.55 14.40 re S
+0.55 w 198.55 122.89 307.19 14.40 re S
+0.55 w 505.73 122.89 49.55 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 113.79 Tm (14:00:08.000) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 200.15 113.79 Tm (13:59) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 507.33 113.79 Tm (57,02) Tj ET
+0.55 w 40.00 108.49 158.55 14.40 re S
+0.55 w 198.55 108.49 307.19 14.40 re S
+0.55 w 505.73 108.49 49.55 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 99.39 Tm (14:00:59.999) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 200.15 99.39 Tm (13:59) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 507.33 99.39 Tm (57,02) Tj ET
+0.55 w 40.00 94.09 158.55 14.40 re S
+0.55 w 198.55 94.09 307.19 14.40 re S
+0.55 w 505.73 94.09 49.55 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 84.99 Tm (14:01:00.000) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 200.15 84.99 Tm (13:59 \(14:00 endet genau jetzt\)) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 507.33 84.99 Tm (57,02) Tj ET
+0.55 w 40.00 79.69 158.55 14.40 re S
+0.55 w 198.55 79.69 307.19 14.40 re S
+0.55 w 505.73 79.69 49.55 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 70.59 Tm (14:01:00.001) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 200.15 70.59 Tm (14:00) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 507.33 70.59 Tm (56,92) Tj ET
+0.55 w 40.00 65.29 158.55 14.40 re S
+0.55 w 198.55 65.29 307.19 14.40 re S
+0.55 w 505.73 65.29 49.55 14.40 re S
+BT /F1 9.40 Tf 1 0 0 1 40.00 59.29 Tm (Diese Fassung legt den Grenzfall exakt am Minutenwechsel streng konservativ fest \(in Fassung 1 nutzte) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 40.00 24.00 Tm (MH-02.1 - Zeitliche Preisberechnung - Seite 2 von 5) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 9 0 R >>
+endobj
+11 0 obj
+<< /Length 8970 >>
+stream
+BT /F1 9.40 Tf 1 0 0 1 40.00 795.89 Tm (14:01:00.000 noch die Kerze 14:00\). Auf dem Datensatz aendern sich die Zahlen dadurch nicht: Kein) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 783.69 Tm (Trade liegt genau auf einer Minutengrenze \(fruehester Trade 14:00:00.019\).) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 767.99 Tm (- Fehlende vorherige Kerze: Grund vorherige_kerze_fehlt, Status NOT_VERIFIED, kein Schaetzwert, Punkt) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 756.19 Tm (wird nicht verwendet.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 742.89 Tm (- Unklarer Zeitstempel: fehlende oder nicht ganzzahlige time, oder timestamp \(Sekunde\) passt nicht zu) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 731.09 Tm (time // 1000 -> Grund zeitstempel_unklar, Status NOT_VERIFIED.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 717.79 Tm (- Nicht eindeutiger Trade: leere oder fehlende Signatur -> Grund trade_nicht_eindeutig; exakte) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 705.99 Tm (Doppelzeile -> wie in MH-02 doppelte_zeile; beides NOT_VERIFIED.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 692.69 Tm (- Unveraendert aus MH-02: erster Buy mit Preis nach create, einheitlich USD, fehlender Preis ->) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 680.89 Tm (NOT_VERIFIED, Token-Quote -> NOT_VERIFIED, Curve+Pool in einer Zeitreihe, Schwellwert 11x, doppelte) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 669.09 Tm (Zeilen zaehlen einmal.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 649.79 Tm (5. Alt gegen neu auf dem vorhandenen Datensatz) Tj ET
+0.90 g 40.00 615.89 515.28 14.40 re f 0 g
+BT /F3 7.70 Tf 1 0 0 1 41.60 621.19 Tm (Kennzahl) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 332.48 621.19 Tm (alt \(MH-02\)) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 423.90 621.19 Tm (neu \(korrigiert\)) Tj ET
+0.55 w 40.00 615.89 290.88 14.40 re S
+0.55 w 330.88 615.89 91.42 14.40 re S
+0.55 w 422.30 615.89 132.98 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 606.79 Tm (Bestaetigte Gewinner \(HIT\)) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 332.48 606.79 Tm (0) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 423.90 606.79 Tm (0) Tj ET
+0.55 w 40.00 601.49 290.88 14.40 re S
+0.55 w 330.88 601.49 91.42 14.40 re S
+0.55 w 422.30 601.49 132.98 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 592.39 Tm (NO_HIT) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 332.48 592.39 Tm (7) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 423.90 592.39 Tm (7) Tj ET
+0.55 w 40.00 587.09 290.88 14.40 re S
+0.55 w 330.88 587.09 91.42 14.40 re S
+0.55 w 422.30 587.09 132.98 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 577.99 Tm (NOT_VERIFIED) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 332.48 577.99 Tm (417) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 423.90 577.99 Tm (417) Tj ET
+0.55 w 40.00 572.69 290.88 14.40 re S
+0.55 w 330.88 572.69 91.42 14.40 re S
+0.55 w 422.30 572.69 132.98 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 563.59 Tm (Kandidaten >= 11x \(auch ungeprueft\)) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 332.48 563.59 Tm (0) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 423.90 563.59 Tm (0) Tj ET
+0.55 w 40.00 558.29 290.88 14.40 re S
+0.55 w 330.88 558.29 91.42 14.40 re S
+0.55 w 422.30 558.29 132.98 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 549.19 Tm (Hoechstes Multiple geprueft) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 332.48 549.19 Tm (8.063914x) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 423.90 549.19 Tm (8.063914x) Tj ET
+0.55 w 40.00 543.89 290.88 14.40 re S
+0.55 w 330.88 543.89 91.42 14.40 re S
+0.55 w 422.30 543.89 132.98 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 534.79 Tm (Hoechstes Multiple aller Mints) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 332.48 534.79 Tm (10.774623x) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 423.90 534.79 Tm (10.774623x) Tj ET
+0.55 w 40.00 529.49 290.88 14.40 re S
+0.55 w 330.88 529.49 91.42 14.40 re S
+0.55 w 422.30 529.49 132.98 14.40 re S
+BT /F1 9.40 Tf 1 0 0 1 40.00 523.49 Tm (Das hoechste gepruefte Multiple unterscheidet sich nur in der letzten Gleitkommastelle) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 511.29 Tm (\(8,063913556578935 gegen 8,063913556578933; relativ rund 2,5e-16, unter der Vergleichstoleranz) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 499.09 Tm (1e-12\). Eine inhaltliche Aenderung ist das nicht.) Tj ET
+0.90 g 40.00 468.99 515.28 14.40 re f 0 g
+BT /F3 7.70 Tf 1 0 0 1 41.60 474.29 Tm (Aenderung) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 474.29 Tm (Anzahl Mints) Tj ET
+0.55 w 40.00 468.99 241.54 14.40 re S
+0.55 w 281.54 468.99 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 459.89 Tm (Status geaendert) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 459.89 Tm (0) Tj ET
+0.55 w 40.00 454.59 241.54 14.40 re S
+0.55 w 281.54 454.59 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 445.49 Tm (NOT_VERIFIED-Gruende geaendert) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 445.49 Tm (0) Tj ET
+0.55 w 40.00 440.19 241.54 14.40 re S
+0.55 w 281.54 440.19 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 431.09 Tm (Kandidaten-Status geaendert) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 431.09 Tm (0) Tj ET
+0.55 w 40.00 425.79 241.54 14.40 re S
+0.55 w 281.54 425.79 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 416.69 Tm (Einstieg in USD geaendert) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 416.69 Tm (212) Tj ET
+0.55 w 40.00 411.39 241.54 14.40 re S
+0.55 w 281.54 411.39 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 402.29 Tm (Hoechstpreis in USD geaendert) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 402.29 Tm (212) Tj ET
+0.55 w 40.00 396.99 241.54 14.40 re S
+0.55 w 281.54 396.99 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 387.89 Tm (Multiple geaendert) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 387.89 Tm (0) Tj ET
+0.55 w 40.00 382.59 241.54 14.40 re S
+0.55 w 281.54 382.59 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 373.49 Tm (Kursminute geaendert) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 373.49 Tm (212) Tj ET
+0.55 w 40.00 368.19 241.54 14.40 re S
+0.55 w 281.54 368.19 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 359.09 Tm (betroffene Mints gesamt) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 359.09 Tm (212 \(alle mit erstem Buy in SOL\)) Tj ET
+0.55 w 40.00 353.79 241.54 14.40 re S
+0.55 w 281.54 353.79 273.74 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 344.69 Tm (nicht betroffen) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 344.69 Tm (212 \(23 mit erstem Buy in USD, 189 ohne bepreisten ersten ) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 283.14 335.09 Tm (Buy\)) Tj ET
+0.55 w 40.00 329.79 241.54 24.00 re S
+0.55 w 281.54 329.79 273.74 24.00 re S
+BT /F1 9.40 Tf 1 0 0 1 40.00 323.79 Tm (vergleich.csv enthaelt alle 424 Mints mit alt/neu fuer Status, Gruende, Einstieg USD, Hoechstpreis) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 311.59 Tm (USD, Multiple, Kursminute und Kurs; Spalte betroffen = ja/nein. Die 212 betroffenen Zeilen stehen) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 299.39 Tm (oben.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 277.69 Tm (6. Wie viele Faelle bleiben NOT_VERIFIED und warum) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 258.19 Tm (417 von 424 Mints bleiben NOT_VERIFIED; die Gruende sind gegenueber MH-02 unveraendert:) Tj ET
+0.90 g 40.00 228.09 515.28 14.40 re f 0 g
+BT /F3 7.70 Tf 1 0 0 1 41.60 233.39 Tm (Grund) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 485.31 233.39 Tm (Mints) Tj ET
+0.55 w 40.00 228.09 443.71 14.40 re S
+0.55 w 483.71 228.09 71.57 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 218.99 Tm (kein_create_im_datensatz) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 485.31 218.99 Tm (416) Tj ET
+0.55 w 40.00 213.69 443.71 14.40 re S
+0.55 w 483.71 213.69 71.57 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 204.59 Tm (kein_buy_mit_preis_nach_create) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 485.31 204.59 Tm (189) Tj ET
+0.55 w 40.00 199.29 443.71 14.40 re S
+0.55 w 483.71 199.29 71.57 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 190.19 Tm (fehlender_preis) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 485.31 190.19 Tm (67) Tj ET
+0.55 w 40.00 184.89 443.71 14.40 re S
+0.55 w 483.71 184.89 71.57 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 175.79 Tm (sell_vor_erstem_buy) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 485.31 175.79 Tm (59) Tj ET
+0.55 w 40.00 170.49 443.71 14.40 re S
+0.55 w 483.71 170.49 71.57 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 161.39 Tm (bepreister_trade_vor_erstem_buy) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 485.31 161.39 Tm (56) Tj ET
+0.55 w 40.00 156.09 443.71 14.40 re S
+0.55 w 483.71 156.09 71.57 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 146.99 Tm (quote_nicht_in_usd) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 485.31 146.99 Tm (29) Tj ET
+0.55 w 40.00 141.69 443.71 14.40 re S
+0.55 w 483.71 141.69 71.57 14.40 re S
+BT /F1 9.40 Tf 1 0 0 1 40.00 135.69 Tm (Mehrfachnennung moeglich. Ursache ist die Datenbasis aus MH-02: Das Beispiel umfasst nur 18 Sekunden,) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 123.49 Tm (deshalb fehlt bei 416 Mints create im Fenster. Die Korrektur der Kurszeit fuegt keinen neuen Grund) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 111.29 Tm (hinzu: vorherige_kerze_fehlt 0, zeitstempel_unklar 0, trade_nicht_eindeutig 0. Alle 3.000 Trades) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 99.09 Tm (haben konsistente Zeitstempel und eine Signatur; die Kerze 13:59 ist vorhanden.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 77.39 Tm (7. Grenzen der Datenbasis) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 57.89 Tm (- Nur 18 Sekunden, eine Minute: 3.000 Trades, 424 Mints, 2026-12-11 14:00:00-14:00:17 UTC. Das zeigt) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 40.00 24.00 Tm (MH-02.1 - Zeitliche Preisberechnung - Seite 3 von 5) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 11 0 R >>
+endobj
+13 0 obj
+<< /Length 7649 >>
+stream
+BT /F1 9.20 Tf 1 0 0 1 48.00 795.89 Tm (Regeln, nicht die Gewinner.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 782.59 Tm (- Boersenkurse, keine On-Chain-Kurse: Coinbase SOL-USD, Gegenprobe OKX SOL-USDT \(hoechster) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 770.79 Tm (Unterschied 0,088 %\).) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 757.49 Tm (- Keine Multiple-Aenderung auf echten Daten beobachtbar: Weil alle Trades in derselben Minute liegen,) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 745.69 Tm (kuerzt sich der Kursfaktor. Dass sich Multiples und Status aendern koennen, zeigen nur die) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 733.89 Tm (synthetischen Tests 10 und 11.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 720.59 Tm (- Weitere MH-02-Grenzen bleiben: fehlender Preis \(67 Mints\), Token-Quote \(29 Mints\), fehlende) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 708.79 Tm (create/migrate, 7% fehlende Preise laut Quelle, Datenluecken des Anbieters, keine Aussage ueber Zeit) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 696.99 Tm (nach dem 23.12.2026.) Tj ET
+BT /F1 9.20 Tf 1 0 0 1 48.00 683.69 Tm (- Keine erneute Hashes oder Downloads: verwendet wurden nur die bereits vorhandenen MH-02-Dateien.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 664.39 Tm (8. Schlussfolgerung fuer die bisherige Gewinneranalyse) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 644.89 Tm (1. Auf dem vorhandenen Datensatz aendern sich die Gewinnerzahlen nicht: 0 bestaetigte Gewinner, 0) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 632.69 Tm (Kandidaten, 7 NO_HIT, 417 NOT_VERIFIED, hoechstes geprueftes Multiple 8,06x. Die Aussage aus MH-02) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 620.49 Tm (bleibt fuer dieses Beispiel bestehen.) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 604.79 Tm (2. Die alte Berechnungsmethode war trotzdem methodisch falsch: Sie verwendete systematisch den) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 592.59 Tm (Schlusskurs der laufenden Minute. Dass die Status hier gleich bleiben, liegt nur daran, dass alle) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 580.39 Tm (Trades in derselben Minute liegen und sich der Kursfaktor im Multiple kuerzt. Die absoluten) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 568.19 Tm (USD-Betraege waren um 0,1757 % zu niedrig.) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 552.49 Tm (3. Fuer Mehrminuten-Daten \(z. B. der 92-Tage-Lauf\) ist die alte Umrechnung nicht verwendbar. Dort) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 540.29 Tm (muessen Einstieg und Hoechstpreis mit der korrigierten Regel neu gerechnet werden; Status koennen) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 528.09 Tm (sich aendern \(Test 11\). Bis dahin gilt jede alte Gewinnerzahl aus einer Berechnung mit 'Schlusskurs) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 515.89 Tm (derselben Minute' als Korrektur-beduerftig.) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 500.19 Tm (4. Die Korrektur ist umgesetzt und getestet: vorherige abgeschlossene Minute, keine Schaetzung bei) Tj ET
+BT /F1 9.40 Tf 1 0 0 1 40.00 487.99 Tm (fehlender Kerze, NOT_VERIFIED bei unklaren Zeitstempeln oder nicht eindeutigen Trades.) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 466.29 Tm (9. Dateien im Ordner und Pruefbefehle) Tj ET
+0.90 g 40.00 432.39 515.28 14.40 re f 0 g
+BT /F3 7.70 Tf 1 0 0 1 41.60 437.69 Tm (Datei) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 437.69 Tm (Inhalt) Tj ET
+0.55 w 40.00 432.39 228.07 14.40 re S
+0.55 w 268.07 432.39 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 423.29 Tm (REPORT.md / REPORT.pdf) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 423.29 Tm (dieser Bericht) Tj ET
+0.55 w 40.00 417.99 228.07 14.40 re S
+0.55 w 268.07 417.99 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 408.89 Tm (ergebnis.json) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 408.89 Tm (maschinenlesbare Zusammenfassung) Tj ET
+0.55 w 40.00 403.59 228.07 14.40 re S
+0.55 w 268.07 403.59 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 394.49 Tm (vergleich.csv) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 394.49 Tm (alle 424 Mints alt/neu, Spalte betroffen) Tj ET
+0.55 w 40.00 389.19 228.07 14.40 re S
+0.55 w 268.07 389.19 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 380.09 Tm (tests/test_mh021.py) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 380.09 Tm (13 Regressionstests) Tj ET
+0.55 w 40.00 374.79 228.07 14.40 re S
+0.55 w 268.07 374.79 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 365.69 Tm (tests/testergebnis.txt) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 365.69 Tm (Protokoll des Testlaufs) Tj ET
+0.55 w 40.00 360.39 228.07 14.40 re S
+0.55 w 268.07 360.39 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 351.29 Tm (scripts/mh021_auswertung.py) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 351.29 Tm (Regeln, alte und korrigierte Kurszeit) Tj ET
+0.55 w 40.00 345.99 228.07 14.40 re S
+0.55 w 268.07 345.99 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 336.89 Tm (scripts/lauf.py) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 336.89 Tm (Lauf auf dem Datensatz, erzeugt ergebnis.json und vergleich.c) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 327.29 Tm (sv) Tj ET
+0.55 w 40.00 321.99 228.07 24.00 re S
+0.55 w 268.07 321.99 287.21 24.00 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 312.89 Tm (scripts/bericht.py) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 312.89 Tm (baut Bericht und PDF) Tj ET
+0.55 w 40.00 307.59 228.07 14.40 re S
+0.55 w 268.07 307.59 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 298.49 Tm (raw/lauf.txt) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 298.49 Tm (Protokoll des Laufs) Tj ET
+0.55 w 40.00 293.19 228.07 14.40 re S
+0.55 w 268.07 293.19 287.21 14.40 re S
+BT /F3 7.70 Tf 1 0 0 1 41.60 284.09 Tm (SHA256SUMS.txt) Tj ET
+BT /F3 7.70 Tf 1 0 0 1 269.67 284.09 Tm (Pruefsummen aller Dateien in diesem Ordner \(ohne sich selbst\)) Tj ET
+0.55 w 40.00 278.79 228.07 14.40 re S
+0.55 w 268.07 278.79 287.21 14.40 re S
+BT /F3 8.00 Tf 1 0 0 1 48.00 272.79 Tm (python3 files/mh-02-1/tests/test_mh021.py -v) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 262.79 Tm (python3 files/mh-02-1/scripts/lauf.py) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 252.79 Tm (cd files/mh-02-1 && sha256sum -c SHA256SUMS.txt) Tj ET
+BT /F2 12.50 Tf 1 0 0 1 40.00 232.79 Tm (10. Prueflaufprotokoll) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 213.29 Tm (MH-02.1 - Lauf auf dem kostenlosen Datensatz aus MH-02) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 203.29 Tm (Zeit \(UTC\): 2026-12-25T15:21:23Z) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 193.29 Tm (alt = Schlusskurs derselben Minute \(MH-02\); neu = letzte abgeschlossene Minute vor dem Trade) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 183.29 Tm () Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 173.29 Tm (Datenbasis: 3011 Events, 3000 Trades, 424 Mints, 11 Kerzen \(Coinbase SOL-USD 1m\)) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 163.29 Tm (Handelszeitraum: 2026-12-11T14:00:00Z bis 2026-12-11T14:00:17Z; alle Trades in Minute 14:00 UTC: 3000) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 153.29 Tm (Kurs alt \(14:00\): 56.92; Kurs neu \(13:59\): 57.02; Aenderung: 0.1757 %) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 143.29 Tm () Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 133.29 Tm (Replikation MH-02 mit alter Fassung: 424 Mints, 7632 Felder verglichen, Abweichungen: 0 -> OK) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 123.29 Tm () Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 113.29 Tm (Status alt/neu:) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 103.29 Tm (  alt: {"NOT_VERIFIED": 417, "NO_HIT": 7}; HIT: 0; Kandidaten: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 93.29 Tm (  neu: {"NOT_VERIFIED": 417, "NO_HIT": 7}; HIT: 0; Kandidaten: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 83.29 Tm (  verified_multiple_max alt/neu: 8.063913556578935 / 8.063913556578933) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 73.29 Tm (  candidate_multiple_max alt/neu: 10.774623422546055 / 10.774623422546055) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 63.29 Tm () Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 53.29 Tm (Aenderungen:) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 40.00 24.00 Tm (MH-02.1 - Zeitliche Preisberechnung - Seite 4 von 5) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 13 0 R >>
+endobj
+15 0 obj
+<< /Length 3093 >>
+stream
+BT /F3 8.00 Tf 1 0 0 1 48.00 795.89 Tm (  status_geaendert: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 785.89 Tm (  reasons_geaendert: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 775.89 Tm (  hit_candidate_geaendert: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 765.89 Tm (  first_usd_geaendert: 212) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 755.89 Tm (  max_usd_geaendert: 212) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 745.89 Tm (  multiple_geaendert: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 735.89 Tm (  kursminute_geaendert: 212) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 725.89 Tm (  betroffene_mints: 212) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 715.89 Tm (  nicht_betroffen: 212) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 705.89 Tm (  betroffene Mints nach erstem Buy: SOL=212, USD=0, ohne ersten Buy=0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 695.89 Tm () Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 685.89 Tm (Gruende NOT_VERIFIED neu vs alt \(gleich?\): True) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 675.89 Tm (  neu: {"kein_create_im_datensatz": 416, "bepreister_trade_vor_erstem_buy": 56, "sell_vor_erstem_buy": 5) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 665.89 Tm (9, "fehlender_preis": 67, "kein_buy_mit_preis_nach_create": 189, "quote_nicht_in_usd": 29}) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 655.89 Tm () Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 645.89 Tm (Grenzfaelle echte Daten:) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 635.89 Tm (  trades_gesamt: 3000) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 625.89 Tm (  trades_in_minute_14_00_utc: 3000) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 615.89 Tm (  trades_minuten_verteilung: {"2026-12-11T14:00:00Z": 3000}) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 605.89 Tm (  trades_am_minutenanfang: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 595.89 Tm (  trades_innerhalb_minute: 3000) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 585.89 Tm (  trades_am_minutenwechsel: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 575.89 Tm (  trades_exakt_am_minutenanfang: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 565.89 Tm (  trades_deren_kerze_erst_am_trade_ende: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 555.89 Tm (  mehrere_trades_in_derselben_minute_mints: 235) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 545.89 Tm (  trades_SOL_gesamt: 2724) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 535.89 Tm (  trades_SOL_alter_kurs_minute_gleich_trade_minute: 2724) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 525.89 Tm (  trades_SOL_neuer_kurs_minute_vor_trade: 2724) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 515.89 Tm (  trades_ohne_vorherige_kerze: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 505.89 Tm (  mints_mit_vorherige_kerze_fehlt: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 495.89 Tm (  mints_mit_zeitstempel_unklar: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 485.89 Tm (  mints_mit_trade_nicht_eindeutig: 0) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 475.89 Tm (  datenzeitraum_utc: {'von': '2026-12-11T14:00:00Z', 'bis': '2026-12-11T14:00:17Z'}) Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 465.89 Tm () Tj ET
+BT /F3 8.00 Tf 1 0 0 1 48.00 455.89 Tm (Tests: {"datei": "tests/testergebnis.txt", "ausgefuehrt": true, "anzahl": 13, "status": "OK"}) Tj ET
+BT /F1 7.5 Tf 1 0 0 1 40.00 24.00 Tm (MH-02.1 - Zeitliche Preisberechnung - Seite 5 von 5) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 15 0 R >>
+endobj
+xref
+0 17
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000149 00000 n 
+0000000246 00000 n 
+0000000348 00000 n 
+0000000443 00000 n 
+0000000543 00000 n 
+0000008795 00000 n 
+0000008957 00000 n 
+0000019189 00000 n 
+0000019352 00000 n 
+0000028375 00000 n 
+0000028539 00000 n 
+0000036241 00000 n 
+0000036405 00000 n 
+0000039551 00000 n 
+trailer
+<< /Size 17 /Root 1 0 R >>
+startxref
+39715
+%%EOF

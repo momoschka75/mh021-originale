@@ -1,0 +1,51 @@
+MH-02.1 - Lauf auf dem kostenlosen Datensatz aus MH-02
+Zeit (UTC): 2026-12-25T15:21:23Z
+alt = Schlusskurs derselben Minute (MH-02); neu = letzte abgeschlossene Minute vor dem Trade
+
+Datenbasis: 3011 Events, 3000 Trades, 424 Mints, 11 Kerzen (Coinbase SOL-USD 1m)
+Handelszeitraum: 2026-12-11T14:00:00Z bis 2026-12-11T14:00:17Z; alle Trades in Minute 14:00 UTC: 3000
+Kurs alt (14:00): 56.92; Kurs neu (13:59): 57.02; Aenderung: 0.1757 %
+
+Replikation MH-02 mit alter Fassung: 424 Mints, 7632 Felder verglichen, Abweichungen: 0 -> OK
+
+Status alt/neu:
+  alt: {"NOT_VERIFIED": 417, "NO_HIT": 7}; HIT: 0; Kandidaten: 0
+  neu: {"NOT_VERIFIED": 417, "NO_HIT": 7}; HIT: 0; Kandidaten: 0
+  verified_multiple_max alt/neu: 8.063913556578935 / 8.063913556578933
+  candidate_multiple_max alt/neu: 10.774623422546055 / 10.774623422546055
+
+Aenderungen:
+  status_geaendert: 0
+  reasons_geaendert: 0
+  hit_candidate_geaendert: 0
+  first_usd_geaendert: 212
+  max_usd_geaendert: 212
+  multiple_geaendert: 0
+  kursminute_geaendert: 212
+  betroffene_mints: 212
+  nicht_betroffen: 212
+  betroffene Mints nach erstem Buy: SOL=212, USD=0, ohne ersten Buy=0
+
+Gruende NOT_VERIFIED neu vs alt (gleich?): True
+  neu: {"kein_create_im_datensatz": 416, "bepreister_trade_vor_erstem_buy": 56, "sell_vor_erstem_buy": 59, "fehlender_preis": 67, "kein_buy_mit_preis_nach_create": 189, "quote_nicht_in_usd": 29}
+
+Grenzfaelle echte Daten:
+  trades_gesamt: 3000
+  trades_in_minute_14_00_utc: 3000
+  trades_minuten_verteilung: {"2026-12-11T14:00:00Z": 3000}
+  trades_am_minutenanfang: 0
+  trades_innerhalb_minute: 3000
+  trades_am_minutenwechsel: 0
+  trades_exakt_am_minutenanfang: 0
+  trades_deren_kerze_erst_am_trade_ende: 0
+  mehrere_trades_in_derselben_minute_mints: 235
+  trades_SOL_gesamt: 2724
+  trades_SOL_alter_kurs_minute_gleich_trade_minute: 2724
+  trades_SOL_neuer_kurs_minute_vor_trade: 2724
+  trades_ohne_vorherige_kerze: 0
+  mints_mit_vorherige_kerze_fehlt: 0
+  mints_mit_zeitstempel_unklar: 0
+  mints_mit_trade_nicht_eindeutig: 0
+  datenzeitraum_utc: {'von': '2026-12-11T14:00:00Z', 'bis': '2026-12-11T14:00:17Z'}
+
+Tests: {"datei": "tests/testergebnis.txt", "ausgefuehrt": true, "anzahl": 13, "status": "OK"}

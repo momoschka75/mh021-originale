@@ -1,0 +1,18 @@
+test_01_trade_am_minutenanfang_nutzt_vorherige_kerze (__main__.ZeitlicheKursberechnung.test_01_trade_am_minutenanfang_nutzt_vorherige_kerze) ... ok
+test_02_trade_innerhalb_der_minute_nutzt_vorherige_kerze (__main__.ZeitlicheKursberechnung.test_02_trade_innerhalb_der_minute_nutzt_vorherige_kerze) ... ok
+test_03_trade_am_minutenwechsel (__main__.ZeitlicheKursberechnung.test_03_trade_am_minutenwechsel) ... ok
+test_04_mehrere_trades_in_derselben_minute_gleicher_kurs (__main__.ZeitlicheKursberechnung.test_04_mehrere_trades_in_derselben_minute_gleicher_kurs) ... ok
+test_05_fehlende_vorherige_kerze_not_verified (__main__.ZeitlicheKursberechnung.test_05_fehlende_vorherige_kerze_not_verified) ... ok
+test_06_unabhaengig_von_aktueller_und_zukuenftiger_kerze (__main__.ZeitlicheKursberechnung.test_06_unabhaengig_von_aktueller_und_zukuenftiger_kerze) ... ok
+test_07_unklare_zeitstempel_not_verified (__main__.ZeitlicheKursberechnung.test_07_unklare_zeitstempel_not_verified) ... ok
+test_08_doppelte_zeile_not_verified (__main__.ZeitlicheKursberechnung.test_08_doppelte_zeile_not_verified) ... ok
+test_09_nicht_eindeutiger_trade_ohne_signatur (__main__.ZeitlicheKursberechnung.test_09_nicht_eindeutiger_trade_ohne_signatur) ... ok
+test_10_schwelle_ueber_minutengrenze (__main__.ZeitlicheKursberechnung.test_10_schwelle_ueber_minutengrenze) ... ok
+test_11_alt_und_neu_koennen_status_aendern (__main__.ZeitlicheKursberechnung.test_11_alt_und_neu_koennen_status_aendern) ... ok
+test_12_alte_fassung_reproduziert_mh02_genau (__main__.ZeitlicheKursberechnung.test_12_alte_fassung_reproduziert_mh02_genau) ... ok
+test_13_echtdaten_korrektur (__main__.ZeitlicheKursberechnung.test_13_echtdaten_korrektur) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.303s
+
+OK

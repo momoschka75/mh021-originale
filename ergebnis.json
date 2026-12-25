@@ -1,0 +1,136 @@
+{
+ "projekt": "MH-02.1",
+ "titel": "Kompaktpruefung der zeitlichen Preisberechnung (SOL/USD)",
+ "erstellt_utc": "2026-12-25T15:21:23Z",
+ "auftrag": "Korrigieren, dass fuer einen Trade nicht der Schlusskurs derselben Minute (Zukunftsinformation) verwendet wird; stattdessen letzte vollstaendig abgeschlossene Minute davor. Fehlende Kerzen, unklare Zeitstempel, nicht eindeutige Trades => NOT_VERIFIED.",
+ "datenbasis": {
+  "trades_datei": "files/mh02/solana-sample.jsonl",
+  "trades_datei_geaendert": false,
+  "kurse_datei": "files/mh02/sol-usd-kurse.json",
+  "kurse_datei_geaendert": false,
+  "altergebnis_datei": "files/mh02/mh02-ergebnis.json",
+  "events": 3011,
+  "trades": 3000,
+  "mints": 424,
+  "kerzen": 11,
+  "kerzen_primary": "Coinbase Exchange SOL-USD, 1m Schliesskurs",
+  "kerzen_gegenprobe": "OKX SOL-USDT, 1m Schliesskurs",
+  "gegenprobe_max_rel_pct": 0.088,
+  "kurs_alt_14_00": 56.92,
+  "kurs_neu_13_59": 57.02,
+  "kurs_aenderung_prozent": 0.1757
+ },
+ "befund": {
+  "alte_regel": "Kurs = Schliesskurs der Minute floor(time/60000)*60 (also der laufenden Minute).",
+  "problem": "Der Schliesskurs der laufenden Minute ist erst am Ende dieser Minute bekannt. Fuer einen Trade bei 14:00:08 ist er Zukunftsinformation.",
+  "neue_regel": "Kurs = Schliesskurs der letzten vollstaendig abgeschlossenen Minute, die STRIKT vor dem Trade abgeschlossen ist: candle_minute + 60 < trade_time; minute = floor((time_ms-1)/60000)*60 - 60.",
+  "begruendung_grenze": "Streng konservativ: 14:00:00.000 nutzt 13:58 (13:59 endet genau jetzt); 14:00:00.001 bis 14:01:00.000 nutzen 13:59; erst 14:01:00.001 nutzt 14:00.",
+  "keine_schaetzung": "Fehlt die vorherige Kerze, ist der Zeitstempel unklar oder der Trade nicht eindeutig, wird NOT_VERIFIED gesetzt; Punkte ohne Kurs werden nicht geschaetzt."
+ },
+ "replikation_mh02": {
+  "mints_verglichen": 424,
+  "felder_verglichen": 7632,
+  "abweichungen": 0,
+  "status": "OK"
+ },
+ "alt": {
+  "status_counts": {
+   "NOT_VERIFIED": 417,
+   "NO_HIT": 7
+  },
+  "verified_hits": [],
+  "hit_candidates": [],
+  "verified_multiple_max": 8.063913556578935,
+  "candidate_multiple_max": 10.774623422546055,
+  "reason_counts": {
+   "kein_create_im_datensatz": 416,
+   "bepreister_trade_vor_erstem_buy": 56,
+   "sell_vor_erstem_buy": 59,
+   "fehlender_preis": 67,
+   "kein_buy_mit_preis_nach_create": 189,
+   "quote_nicht_in_usd": 29
+  }
+ },
+ "neu": {
+  "status_counts": {
+   "NOT_VERIFIED": 417,
+   "NO_HIT": 7
+  },
+  "verified_hits": [],
+  "hit_candidates": [],
+  "verified_multiple_max": 8.063913556578933,
+  "candidate_multiple_max": 10.774623422546055,
+  "reason_counts": {
+   "kein_create_im_datensatz": 416,
+   "bepreister_trade_vor_erstem_buy": 56,
+   "sell_vor_erstem_buy": 59,
+   "fehlender_preis": 67,
+   "kein_buy_mit_preis_nach_create": 189,
+   "quote_nicht_in_usd": 29
+  }
+ },
+ "aenderungen": {
+  "status_geaendert": 0,
+  "reasons_geaendert": 0,
+  "hit_candidate_geaendert": 0,
+  "first_usd_geaendert": 212,
+  "max_usd_geaendert": 212,
+  "multiple_geaendert": 0,
+  "kursminute_geaendert": 212,
+  "betroffene_mints": 212,
+  "nicht_betroffen": 212,
+  "davon_betroffen": {
+   "erster_buy_SOL": 212,
+   "erster_buy_USD": 0,
+   "ohne_ersten_buy": 0
+  },
+  "status_wechsel_liste": [],
+  "gewinnertypen": {
+   "bestaetigte_gewinner_alt": 0,
+   "bestaetigte_gewinner_neu": 0,
+   "NO_HIT_alt": 7,
+   "NO_HIT_neu": 7,
+   "NOT_VERIFIED_alt": 417,
+   "NOT_VERIFIED_neu": 417,
+   "hit_candidates_alt": 0,
+   "hit_candidates_neu": 0
+  }
+ },
+ "grenzfaelle_echtdaten": {
+  "trades_gesamt": 3000,
+  "trades_in_minute_14_00_utc": 3000,
+  "trades_minuten_verteilung": {
+   "2026-12-11T14:00:00Z": 3000
+  },
+  "trades_am_minutenanfang": 0,
+  "trades_innerhalb_minute": 3000,
+  "trades_am_minutenwechsel": 0,
+  "trades_exakt_am_minutenanfang": 0,
+  "trades_deren_kerze_erst_am_trade_ende": 0,
+  "mehrere_trades_in_derselben_minute_mints": 235,
+  "trades_SOL_gesamt": 2724,
+  "trades_SOL_alter_kurs_minute_gleich_trade_minute": 2724,
+  "trades_SOL_neuer_kurs_minute_vor_trade": 2724,
+  "trades_ohne_vorherige_kerze": 0,
+  "mints_mit_vorherige_kerze_fehlt": 0,
+  "mints_mit_zeitstempel_unklar": 0,
+  "mints_mit_trade_nicht_eindeutig": 0,
+  "datenzeitraum_utc": {
+   "von": "2026-12-11T14:00:00Z",
+   "bis": "2026-12-11T14:00:17Z"
+  }
+ },
+ "tests": {
+  "datei": "tests/testergebnis.txt",
+  "ausgefuehrt": true,
+  "anzahl": 13,
+  "status": "OK"
+ },
+ "grenzen": [
+  "Kostenloser Beispieldatensatz: 3.000 Trades, 424 Mints, 18 Sekunden am 2026-12-11 ab 14:00 UTC. Er zeigt Regeln, nicht die Gewinner.",
+  "SOL/USD sind Boersenkurse (Coinbase SOL-USD, Gegenprobe OKX SOL-USDT, max. 0,088 % Abweichung), keine On-Chain-Kurse.",
+  "Alle Trades liegen in derselben Minute 14:00 UTC, keiner genau auf einer Minutengrenze (fruehester 14:00:00.019). Deshalb aendert die Korrektur hier nur USD-Betraege, keine Multipes und keine Status. Dass Multiples sich aendern koennen, zeigen nur synthetische Tests (z. B. Test 10/11).",
+  "Felder price=null, Token-Quote, fehlende create/migrate fuehren wie in MH-02 zu NOT_VERIFIED; daran aendert die Korrektur nichts.",
+  "Es wurde nichts auf einem Server und nichts an MH-01-, MH-02- oder MH-FREE-Dateien geaendert."
+ ]
+}
