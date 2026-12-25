@@ -1,0 +1,157 @@
+{
+ "comparison": {
+  "order_checks": {
+   "block_non_decreasing": true,
+   "blocks": 3000,
+   "txIndex_present_trades": 3000,
+   "txIndex_null_trades": 0
+  },
+  "old": {
+   "mints": 424,
+   "mints_with_price": 376,
+   "hits_11x": 0,
+   "hit_mints": [],
+   "first_priced_trade_is_sell": 185,
+   "mints_first_trade_is_sell_any": 185,
+   "multi_quote_mints": 8,
+   "missing_price_treated_as_no_hit": true
+  },
+  "new": {
+   "threshold": 11.0,
+   "mints": 424,
+   "status_counts": {
+    "NOT_VERIFIED": 417,
+    "NO_HIT": 7
+   },
+   "reason_counts": {
+    "kein_create_im_datensatz": 416,
+    "bepreister_trade_vor_erstem_buy": 56,
+    "sell_vor_erstem_buy": 59,
+    "fehlender_preis": 67,
+    "kein_buy_mit_preis_nach_create": 189,
+    "quote_nicht_in_usd": 29
+   },
+   "verified_hits": [],
+   "hit_candidates": [],
+   "verified_multiple_max": 8.063913556578935,
+   "candidate_multiple_max": 10.774623422546055
+  },
+  "differences": {
+   "old_hit_mints": [],
+   "new_verified_hit_mints": [],
+   "new_hit_candidate_mints": [],
+   "mints_where_first_price_changed_same_quote": 219,
+   "mints_where_multiple_changed_same_quote": 41,
+   "largest_multiple_changes": [
+    {
+     "mint": "CA3Kv9UgAZA5V4UbgCruTyCtk6qfAu8FQJKwvfCmpump",
+     "old_multiple": 1.0,
+     "new_multiple": 1.63827860084195,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "FVPptV7a5fz5Auxxpg53AuM3LfbxepqCWyRxZKNzpump",
+     "old_multiple": 2.1469552147801045,
+     "new_multiple": 2.690990963915955,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "2PQ1AdB8ueFpown8p2PwsFENNpHcdfS9h1oHFi4wpump",
+     "old_multiple": 1.0,
+     "new_multiple": 1.4173569145379774,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "6hgfRvqUBsCdTFaSWYBK5qoVY692YwZ6XgEvjbEppump",
+     "old_multiple": 2.9914160180619374,
+     "new_multiple": 3.3468055757305275,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "CC9HudZYXrjRZAM9QpVX3sTwcBRygAGsqVeWpuTypump",
+     "old_multiple": 1.0847864327697134,
+     "new_multiple": 1.3657017523974315,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "6Ef62xiiSQD1BVeucGA5YKoBZod4PoQUs4jcmYFhpump",
+     "old_multiple": 1.3414275267470173,
+     "new_multiple": 1.5950846343468799,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "GzQ2gcmyQPfn18AJ3s4J1JLfdx7AUXGK7kWUFbTpump",
+     "old_multiple": 1.2456023443478064,
+     "new_multiple": 1.0041097384889384,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "4JoVhR8KMPCYQyDvyDwF9vQfpLZQCiKE4Wm5x6Tupump",
+     "old_multiple": 1.0,
+     "new_multiple": 1.19708363224897,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "A68Jbz3vKB3GM37Y3RsDDBrkaUBV7cGkqgLD2bUHpump",
+     "old_multiple": 1.147450512191303,
+     "new_multiple": 1.2659910822861775,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    },
+    {
+     "mint": "9ygr3TwsMP6ZSGzFE5F6mjbF2Wwq8BaFADHSA8opump",
+     "old_multiple": 1.0,
+     "new_multiple": 1.0768233074611777,
+     "reasons": [
+      "bepreister_trade_vor_erstem_buy",
+      "kein_create_im_datensatz",
+      "sell_vor_erstem_buy"
+     ]
+    }
+   ]
+  },
+  "rates": {
+   "crosscheck_max_rel_pct": 0.088,
+   "minutes": 11
+  }
+ },
+ "statuses": {
+  "NOT_VERIFIED": 417,
+  "NO_HIT": 7
+ }
+}
